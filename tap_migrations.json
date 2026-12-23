@@ -1,0 +1,5 @@
+{
+  "cargo-shear": "homebrew/core",
+  "ferron": "homebrew/core",
+  "haskell-stack": "homebrew/core"
+}
