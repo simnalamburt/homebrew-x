@@ -65,6 +65,8 @@ These packages have outlived their usefulness, but have been preserved for histo
 A fast, memory-safe web server written in Rust.
 
 This formula has been deprecated since [ferron has been migrated to homebrew-core][core#220850].
+
+It was removed from this tap in [`76b1f2a`], long after the homebrew-core version became available.
 ```bash
 # Deprecated
 brew install simnalamburt/x/ferron
@@ -77,6 +79,8 @@ brew install ferron
 Detect and remove unused dependencies from `Cargo.toml` in Rust projects.
 
 This formula has been deprecated since [cargo-shear has been migrated to homebrew-core][core#220832].
+
+It was removed from this tap in [`76b1f2a`], long after the homebrew-core version became available.
 ```bash
 # Deprecated
 brew install simnalamburt/x/cargo-shear
@@ -104,6 +108,8 @@ brew services start ra-multiplex
 haskell-stack patched to work with Apple Silicon. See [Homebrew/homebrew-core#95032][core#95032] and [commercialhaskell/stack#5677](https://github.com/commercialhaskell/stack/pull/5677) for the upstream PRs.
 
 This formula has been deprecated since the official version of haskell-stack now supports Apple Silicon.
+
+It was removed from this tap in [`76b1f2a`], long after the homebrew-core version became available.
 
 ```bash
 # Deprecated
@@ -153,3 +159,4 @@ and the [Apache License (Version 2.0)]. See [COPYRIGHT] for details.
 [MIT license]: LICENSE-MIT
 [Apache License (Version 2.0)]: LICENSE-APACHE
 [COPYRIGHT]: COPYRIGHT
+[`76b1f2a`]: https://github.com/simnalamburt/homebrew-x/commit/76b1f2a9481e06d5dcafec2f7be04a215d850f02
