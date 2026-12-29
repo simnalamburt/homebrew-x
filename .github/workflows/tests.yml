@@ -19,10 +19,12 @@ jobs:
     strategy:
       matrix:
         os:
+          # Every formula in this tap currently needs a build dependency
+          # without an Intel macOS bottle. test-bot skips those builds and
+          # can report success without producing any bottles (see PR #53).
+          # Revisit Intel runners when a formula can build there again.
           - macos-15 # arm64
-          - macos-15-intel # amd64
           - macos-26 # arm64
-          - macos-26-intel # amd64
           - xcode-27 # arm64, macOS 27
         include:
           - os: ubuntu-26.04
