@@ -11,6 +11,15 @@ class Gitstatus < Formula
     skip "Pinned to a commit of a patched fork"
   end
 
+  bottle do
+    root_url "https://github.com/simnalamburt/homebrew-x/releases/download/gitstatus-1.5.5+simnalamburt.17.g70a9b77"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "969a7be2bc6f11f16b1ff93a8dfd24a3b350410ceac7d1525f4f5d47cd51ef69"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "94985300ef31a649088799aa5ceb127c68e208c40f3204e245b9fa258d0351d0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "14ae2b10f8245485901395bf2f0e4356414b471303e5797a28adef17888c9f44"
+    sha256 cellar: :any,                 arm64_linux:       "73e9c68276e6e47c55934efd5cf6dbbdabc5c0838ddf368a981acbcc882f81df"
+    sha256 cellar: :any,                 x86_64_linux:      "09cef42babc898c6e2bab20ce50f60e66454b8aa023585db29b7d8e9de5949a6"
+  end
+
   depends_on "cmake" => :build
 
   uses_from_macos "zlib"
