@@ -1,23 +1,14 @@
 class Gitstatus < Formula
   desc "Status daemon used by shell prompts"
   homepage "https://github.com/simnalamburt/gitstatus"
-  url "https://github.com/simnalamburt/gitstatus/archive/70a9b7752aa2b9d34d17aa063e6b2db27cd3eb2e.tar.gz"
-  version "1.5.5+simnalamburt.17.g70a9b77"
-  sha256 "8eb50dfe359a54582027b5eef0175bce1347007b508967ad6f910426ad2229dc"
+  url "https://github.com/simnalamburt/gitstatus/archive/21242047dfa06eeef77687c5e41200f1f63b48e5.tar.gz"
+  version "1.5.5+simnalamburt.18.g2124204"
+  sha256 "e7c401afe442ef3625a2f6eff5851359f72bf8f78a35a5b53edbc84a2dc72b99"
   license "GPL-3.0-or-later"
   head "https://github.com/simnalamburt/gitstatus.git", branch: "master"
 
   livecheck do
     skip "Pinned to a commit of a patched fork"
-  end
-
-  bottle do
-    root_url "https://github.com/simnalamburt/homebrew-x/releases/download/gitstatus-1.5.5+simnalamburt.17.g70a9b77"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "969a7be2bc6f11f16b1ff93a8dfd24a3b350410ceac7d1525f4f5d47cd51ef69"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "94985300ef31a649088799aa5ceb127c68e208c40f3204e245b9fa258d0351d0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "14ae2b10f8245485901395bf2f0e4356414b471303e5797a28adef17888c9f44"
-    sha256 cellar: :any,                 arm64_linux:       "73e9c68276e6e47c55934efd5cf6dbbdabc5c0838ddf368a981acbcc882f81df"
-    sha256 cellar: :any,                 x86_64_linux:      "09cef42babc898c6e2bab20ce50f60e66454b8aa023585db29b7d8e9de5949a6"
   end
 
   depends_on "cmake" => :build
