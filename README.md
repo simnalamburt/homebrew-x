@@ -89,10 +89,13 @@ brew install simnalamburt/x/cargo-shear
 brew install cargo-shear
 ```
 
-### [ra-multiplex](https://github.com/pr2502/ra-multiplex)
+### [ra-multiplex](https://codeberg.org/p2502/lspmux)
 Allows sharing a single rust-analyzer server instance among multiple LSP clients to save resources.
 
-This formula has been deprecated since [ra-multiplex has been migrated to homebrew-core][core#210511].
+This formula was deprecated after [ra-multiplex migrated to homebrew-core][core#210511].
+The project was later renamed to lspmux.
+
+It was removed from this tap in [`388291c`].
 
 ```bash
 # Deprecated
@@ -100,8 +103,8 @@ brew install simnalamburt/x/ra-multiplex
 brew services start simnalamburt/x/ra-multiplex
 
 # Use homebrew/core version instead
-brew install ra-multiplex
-brew services start ra-multiplex
+brew install lspmux
+brew services start lspmux
 ```
 
 ### haskell-stack
@@ -124,6 +127,8 @@ Podman v3.3.1, patched to work with Apple Silicon. See [simnalamburt/podman](htt
 
 This fork is now deprecated, as the official version of Podman has supported Apple Silicon since v3.4.0.
 
+It was removed from this tap in [`84ac98a`].
+
 ```bash
 # Deprecated
 brew install simnalamburt/x/podman-apple-silicon
@@ -136,6 +141,8 @@ brew install podman
 QEMU v6.1.0 with [Hypervisor.framework](https://developer.apple.com/documentation/hypervisor) patch applied. See [simnalamburt/qemu@hvf](https://github.com/simnalamburt/qemu/tree/hvf) for the patch that is used.
 
 This fork is now deprecated, as the official version of QEMU has added 'hvf' accelerator support for AArch64 guests on Apple Silicon hosts since v6.2.0.
+
+It was removed from this tap in [`84ac98a`].
 
 ```bash
 # Deprecated
@@ -160,3 +167,5 @@ and the [Apache License (Version 2.0)]. See [COPYRIGHT] for details.
 [Apache License (Version 2.0)]: LICENSE-APACHE
 [COPYRIGHT]: COPYRIGHT
 [`76b1f2a`]: https://github.com/simnalamburt/homebrew-x/commit/76b1f2a9481e06d5dcafec2f7be04a215d850f02
+[`388291c`]: https://github.com/simnalamburt/homebrew-x/commit/388291c7e18ce7ffecf5fa6b996e3cdec8245481
+[`84ac98a`]: https://github.com/simnalamburt/homebrew-x/commit/84ac98aeaf19840837d681c7ee2095d966094358
