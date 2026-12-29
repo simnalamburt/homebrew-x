@@ -7,7 +7,7 @@ Patched version of gitstatusd with git reftable support. See
 context of this patch.
 ```bash
 brew install simnalamburt/x/gitstatus
-export GITSTATUS_DAEMON=/opt/homebrew/bin/gitstatusd
+export GITSTATUS_DAEMON="$(brew --prefix)/bin/gitstatusd"
 ```
 
 ### [cargo-criterion](https://github.com/bheisler/cargo-criterion)
