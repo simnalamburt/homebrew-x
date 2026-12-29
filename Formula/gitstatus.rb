@@ -1,23 +1,14 @@
 class Gitstatus < Formula
   desc "Status daemon used by shell prompts"
   homepage "https://github.com/simnalamburt/gitstatus"
-  url "https://github.com/simnalamburt/gitstatus/archive/46f8d809ec9873f4c0fe56f699a730d5a9863ef6.tar.gz"
-  version "1.5.5+simnalamburt.11.g46f8d80"
-  sha256 "8947c108c8e6d6be0c9a23bf951d25b80a8bbafcf3231c36b1a284e415982b53"
+  url "https://github.com/simnalamburt/gitstatus/archive/70a9b7752aa2b9d34d17aa063e6b2db27cd3eb2e.tar.gz"
+  version "1.5.5+simnalamburt.17.g70a9b77"
+  sha256 "8eb50dfe359a54582027b5eef0175bce1347007b508967ad6f910426ad2229dc"
   license "GPL-3.0-or-later"
   head "https://github.com/simnalamburt/gitstatus.git", branch: "master"
 
   livecheck do
     skip "Pinned to a commit of a patched fork"
-  end
-
-  bottle do
-    root_url "https://github.com/simnalamburt/homebrew-x/releases/download/gitstatus-1.5.5+simnalamburt.11.g46f8d80"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "2ef0af5aa7f884fd9cf666c3003b7aff3564d1b179058eba0fd844a0c11b6aa3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "ba8f5683b0d769576e9a3c0024bad13d67a96352ea60ca955b0a521c99b9da96"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "14d8ecfd1b726ba9785efb4149d70532ff24d705a9bc08a16da61b14fcf5192d"
-    sha256 cellar: :any,                 arm64_linux:   "19d70dd8a5b0ce1e73980d3bbfacda70d609222fb54c55b92b8b5a9da81fecc4"
-    sha256 cellar: :any,                 x86_64_linux:  "fa11a0f83be168756f9deab68177a8dde7b1cf45874e6f270c242bffff8dae34"
   end
 
   depends_on "cmake" => :build
@@ -29,8 +20,8 @@ class Gitstatus < Formula
   end
 
   resource "libgit2" do
-    url "https://github.com/libgit2/libgit2/archive/44c05e5d12f2b8b86b9730bb50f27daf74143782.tar.gz"
-    sha256 "5217ab829229b8435970a76a41e17ba5538926d7cd6cb95a948e761dea72e3c0"
+    url "https://github.com/libgit2/libgit2/archive/refs/tags/v2.0.0.tar.gz"
+    sha256 "8abf4c52a1494031a50ba2e9627027dee21a0c8b146b83b4c913eec21d9782f5"
   end
 
   def install
@@ -53,7 +44,7 @@ class Gitstatus < Formula
 
     (buildpath/"deps").mkpath
     cp resource("libgit2").cached_download,
-       buildpath/"deps/libgit2-44c05e5d12f2b8b86b9730bb50f27daf74143782.tar.gz"
+       buildpath/"deps/libgit2-v2.0.0.tar.gz"
 
     system "./build"
 
