@@ -21,9 +21,12 @@ class Gitstatus < Formula
   end
 
   depends_on "cmake" => :build
-  depends_on "libiconv" => :build if OS.mac?
 
   uses_from_macos "zlib"
+
+  on_macos do
+    depends_on "libiconv" => :build
+  end
 
   resource "libgit2" do
     url "https://github.com/libgit2/libgit2/archive/44c05e5d12f2b8b86b9730bb50f27daf74143782.tar.gz"
