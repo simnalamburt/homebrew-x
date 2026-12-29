@@ -5,7 +5,7 @@ class CargoCriterion < Formula
   homepage "https://github.com/bheisler/cargo-criterion"
   url "https://github.com/bheisler/cargo-criterion/archive/refs/tags/1.1.0.tar.gz"
   sha256 "fe156bf7b360874419f7a97349c9f2fa94ab5fd6dc2c06b0070053f9d5596445"
-  license "Apache-2.0" # Actually it's (Apache-2.0 OR MIT). Commenting it out due to false-alarm of "brew audit"
+  license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/bheisler/cargo-criterion.git", branch: "main"
 
   livecheck do
