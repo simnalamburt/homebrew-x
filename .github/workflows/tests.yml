@@ -23,6 +23,7 @@ jobs:
           - macos-15-intel # amd64
           - macos-26 # arm64
           - macos-26-intel # amd64
+          - xcode-27 # arm64, macOS 27
         include:
           - os: ubuntu-26.04
             container: ghcr.io/homebrew/brew:main
