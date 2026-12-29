@@ -26,4 +26,8 @@ class Bunv < Formula
   def install
     system "zig", "build", *std_zig_args
   end
+
+  test do
+    assert_match "No versions installed", shell_output("#{bin}/bunv 2>&1")
+  end
 end

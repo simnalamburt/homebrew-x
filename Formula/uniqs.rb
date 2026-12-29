@@ -26,4 +26,8 @@ class Uniqs < Formula
 
     generate_completions_from_executable(bin/"uniqs", "completion")
   end
+
+  test do
+    assert_equal "a\nb\n", pipe_output(bin/"uniqs", "a\nb\na\n", 0)
+  end
 end

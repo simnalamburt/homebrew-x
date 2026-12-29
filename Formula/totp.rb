@@ -25,4 +25,8 @@ class Totp < Formula
 
     generate_completions_from_executable(bin/"totp", "completion")
   end
+
+  test do
+    assert_match(/\b\d{6}\s*\z/, pipe_output("#{bin}/totp temp", "JBSWY3DPEHPK3PXP\n", 0))
+  end
 end

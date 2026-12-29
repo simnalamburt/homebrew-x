@@ -26,4 +26,11 @@ class ElbLogParser < Formula
 
     generate_completions_from_executable(bin/"elb-log-parser", "completion")
   end
+
+  test do
+    log = "2015-05-13T23:39:43.945958Z my-lb 192.0.2.1:1234 10.0.0.1:80 0.001 0.002 0.003 200 200 0 57 " \
+          '"GET http://example.com:80/ HTTP/1.1" "curl" - -'
+    output = pipe_output("#{bin}/elb-log-parser --type classic-lb -", "#{log}\n", 0)
+    assert_equal "my-lb", JSON.parse(output).fetch("elb")
+  end
 end

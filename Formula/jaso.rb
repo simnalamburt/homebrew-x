@@ -26,4 +26,9 @@ class Jaso < Formula
 
     generate_completions_from_executable(bin/"jaso", "completion")
   end
+
+  test do
+    (testpath/"e\u0301.txt").write "test"
+    assert_match "é.txt", shell_output("#{bin}/jaso --dry-run . 2>&1")
+  end
 end

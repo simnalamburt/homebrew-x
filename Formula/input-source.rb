@@ -27,4 +27,8 @@ class InputSource < Formula
     # Pick binary from ./zig-out/bin/input-source
     bin.install "zig-out/bin/input-source"
   end
+
+  test do
+    assert_match(/^com\.apple\./, shell_output("#{bin}/input-source list 2>&1"))
+  end
 end
