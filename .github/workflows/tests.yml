@@ -52,7 +52,9 @@ jobs:
 
       - run: brew test-bot --only-setup
 
+      # Run the tap-wide checks once since they are shared across OSes.
       - run: brew test-bot --only-tap-syntax
+        if: matrix.os == 'ubuntu-26.04'
 
       - run: brew test-bot --only-formulae
         if: github.event_name == 'pull_request'
