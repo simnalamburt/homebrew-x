@@ -1,6 +1,8 @@
 {
-  "cargo-shear": "homebrew/core",
   "ferron": "homebrew/core",
+  "cargo-shear": "homebrew/core",
+  "ra-multiplex": "homebrew/core/lspmux",
   "haskell-stack": "homebrew/core",
-  "ra-multiplex": "homebrew/core/lspmux"
+  "podman-apple-silicon": "homebrew/core/podman",
+  "qemu-hvf": "homebrew/core/qemu"
 }

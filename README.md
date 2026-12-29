@@ -68,8 +68,8 @@ This formula has been deprecated since [ferron has been migrated to homebrew-cor
 
 It was removed from this tap in [`76b1f2a`], long after the homebrew-core version became available.
 ```bash
-# Deprecated
-brew install simnalamburt/x/ferron
+# Remove deprecated version
+brew uninstall simnalamburt/x/ferron
 
 # Use homebrew/core version instead
 brew install ferron
@@ -82,8 +82,8 @@ This formula has been deprecated since [cargo-shear has been migrated to homebre
 
 It was removed from this tap in [`76b1f2a`], long after the homebrew-core version became available.
 ```bash
-# Deprecated
-brew install simnalamburt/x/cargo-shear
+# Remove deprecated version
+brew uninstall simnalamburt/x/cargo-shear
 
 # Use homebrew/core version instead
 brew install cargo-shear
@@ -98,9 +98,8 @@ The project was later renamed to lspmux.
 It was removed from this tap in [`388291c`].
 
 ```bash
-# Deprecated
-brew install simnalamburt/x/ra-multiplex
-brew services start simnalamburt/x/ra-multiplex
+# Remove deprecated version
+brew uninstall simnalamburt/x/ra-multiplex
 
 # Use homebrew/core version instead
 brew install lspmux
@@ -115,8 +114,8 @@ This formula has been deprecated since the official version of haskell-stack now
 It was removed from this tap in [`76b1f2a`], long after the homebrew-core version became available.
 
 ```bash
-# Deprecated
-brew install simnalamburt/x/haskell-stack
+# Remove deprecated version
+brew uninstall simnalamburt/x/haskell-stack
 
 # Use homebrew/core version instead
 brew install haskell-stack
@@ -130,8 +129,8 @@ This fork is now deprecated, as the official version of Podman has supported App
 It was removed from this tap in [`84ac98a`].
 
 ```bash
-# Deprecated
-brew install simnalamburt/x/podman-apple-silicon
+# Remove deprecated version
+brew uninstall simnalamburt/x/podman-apple-silicon
 
 # Use homebrew-core version instead
 brew install podman
@@ -145,8 +144,8 @@ This fork is now deprecated, as the official version of QEMU has added 'hvf' acc
 It was removed from this tap in [`84ac98a`].
 
 ```bash
-# Deprecated
-brew install simnalamburt/x/qemu-hvf
+# Remove deprecated version
+brew uninstall simnalamburt/x/qemu-hvf
 
 # Use homebrew-core version instead
 brew install qemu
@@ -163,9 +162,10 @@ and the [Apache License (Version 2.0)]. See [COPYRIGHT] for details.
 [core#210511]: https://github.com/Homebrew/homebrew-core/pull/210511
 [core#95032]: https://github.com/Homebrew/homebrew-core/pull/95032
 
-[MIT license]: LICENSE-MIT
-[Apache License (Version 2.0)]: LICENSE-APACHE
-[COPYRIGHT]: COPYRIGHT
 [`76b1f2a`]: https://github.com/simnalamburt/homebrew-x/commit/76b1f2a9481e06d5dcafec2f7be04a215d850f02
 [`388291c`]: https://github.com/simnalamburt/homebrew-x/commit/388291c7e18ce7ffecf5fa6b996e3cdec8245481
 [`84ac98a`]: https://github.com/simnalamburt/homebrew-x/commit/84ac98aeaf19840837d681c7ee2095d966094358
+
+[MIT license]: LICENSE-MIT
+[Apache License (Version 2.0)]: LICENSE-APACHE
+[COPYRIGHT]: COPYRIGHT
