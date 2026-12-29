@@ -1,5 +1,6 @@
 {
   "cargo-shear": "homebrew/core",
   "ferron": "homebrew/core",
-  "haskell-stack": "homebrew/core"
+  "haskell-stack": "homebrew/core",
+  "ra-multiplex": "homebrew/core/lspmux"
 }
