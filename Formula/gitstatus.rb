@@ -7,6 +7,10 @@ class Gitstatus < Formula
   license "GPL-3.0-or-later"
   head "https://github.com/simnalamburt/gitstatus.git", branch: "master"
 
+  livecheck do
+    skip "Pinned to a commit of a patched fork"
+  end
+
   bottle do
     root_url "https://github.com/simnalamburt/homebrew-x/releases/download/gitstatus-1.5.5+simnalamburt.11.g46f8d80"
     sha256 cellar: :any_skip_relocation, arm64_tahoe:   "2ef0af5aa7f884fd9cf666c3003b7aff3564d1b179058eba0fd844a0c11b6aa3"
